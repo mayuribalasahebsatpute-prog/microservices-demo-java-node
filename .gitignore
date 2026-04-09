@@ -1,0 +1,15 @@
+# Eclipse / STS
+.metadata/
+.project
+.classpath
+.settings/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
